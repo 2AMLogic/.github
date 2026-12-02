@@ -1,18 +1,54 @@
 {
   "dependencies": {
+    "dependabot": {
+      "cooldown": {
+        "routineDays": 14,
+        "securityDays": 1
+      },
+      "groups": {
+        "github-actions": {
+          "patterns": [
+            "*"
+          ],
+          "update-types": [
+            "major",
+            "minor",
+            "patch"
+          ]
+        },
+        "minor-patch": {
+          "patterns": [
+            "*"
+          ],
+          "update-types": [
+            "minor",
+            "patch"
+          ]
+        }
+      },
+      "labels": [
+        "dependencies"
+      ],
+      "schedule": {
+        "day": "monday",
+        "interval": "weekly",
+        "time": "06:00",
+        "timezone": "America/Los_Angeles"
+      }
+    },
     "dependabotAlerts": true,
     "dependabotSecurityUpdates": true,
-    "policySource": "2AMLogic/fleet-gitops dependency-updates.json, rendered into every client's .github/dependabot.yml by 2AMLogic/2am scripts/dependabot-render.py (runbook: 2AMLogic/2am infra/dependabot/README.md; 2AMLogic/2am#4351)",
+    "policySource": "2AMLogic/.loom dependency-updates.json, rendered into every client's .github/dependabot.yml by 2AMLogic/2am scripts/fleet-dependabot-policy.py (runbook: 2AMLogic/2am infra/dependabot/README.md; 2AMLogic/2am#4351)",
     "provider": "dependabot"
   },
   "schemaVersion": 1,
   "source": {
     "files": {
-      "policies/default.json": "a3c57fd85df676dc8ee08215c3522c020b2b00d15be3e5f8b87a2fdacd1fd78b",
-      "policies/organizations/2amlogic.json": "e5a4d273b05d59873629e3f0859ad6c1c318240e3707f7ccf6159bc776fca41f"
+      "policies/default.json": "d67d16cb9d187e555ba43175fee0e533193d4bc9947d3254974760f50a2466f3",
+      "policies/organizations/2amlogic.json": "65250fcbd77f35a545f2610d6ab430d22a1273106c97ee7425e6d8b63a0a4319"
     },
     "kind": "github",
     "repository": "rjwalters/repo",
-    "revision": "017d9dabae9a344ec0bbbb5bf7ac48beb7612af2"
+    "revision": "8d88c88bcfc2277f29966ce473afd2fbade0abed"
   }
 }
