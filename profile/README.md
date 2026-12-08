@@ -17,7 +17,7 @@ Open, agent-native tools for electronics, chip design, and device physics — Sa
 | Instrument | What | Live |
 | :--- | :--- | :--- |
 | **[`frenkel`](https://github.com/2AMLogic/frenkel)** | 3D dielectric breakdown, defect percolation, and Weibull statistics | **[Play in browser](https://frenkel.2amlogic.com)** |
-| **[`lindhard`](https://github.com/2AMLogic/lindhard)** | Monte Carlo ion and electron transport: implant range, cascades, sputtering | **[Launch simulator](https://lindhard.org/calculator/simulator.html)** |
+| **[`lindhard`](https://github.com/2AMLogic/lindhard)** | Monte Carlo ion and electron transport: implant range, cascades, sputtering | **[Play in browser](https://lindhard.org/game/)** |
 | **[`fasterhenry`](https://github.com/2AMLogic/fasterhenry)** | 3D PEEC inductance and skin-effect resistance extractor | **[Benchmarks](https://fasterhenry.org/gallery/)** |
 | **[`geode-fem`](https://github.com/2AMLogic/geode-fem)** | Differentiable finite-element and DG Maxwell solver | **[Docs](https://github.com/2AMLogic/geode-fem#readme)** |
 
