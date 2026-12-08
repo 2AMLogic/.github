@@ -6,7 +6,7 @@ Software development costs are going to zero. Hardware is next.
 
 Open, agent-native tools for electronics, chip design, and device physics — San Francisco.
 
-**[2amlogic.com](https://2amlogic.com)** · **[@2amlogicinc](https://x.com/2amlogicinc)** · **[Notes](https://2amlogic.com/notes)** · **[Pulse](https://2amlogic.com/pulse)**
+**[2amlogic.com](https://2amlogic.com)** · **[@2amlogicinc](https://x.com/2amlogicinc)** · **[The Rig](https://2amlogic.com/rig)** · **[Notes](https://2amlogic.com/notes)** · **[Pulse](https://2amlogic.com/pulse)**
 
 <br clear="right" />
 
@@ -29,8 +29,12 @@ Open, agent-native tools for electronics, chip design, and device physics — Sa
 | **[`kicad-tools`](https://github.com/2AMLogic/kicad-tools)** | Schematic to routed multi-layer PCB, DRC, and fabrication package | **[3D boards (`kicad-tools.org`)](https://kicad-tools.org/#demos)** |
 | **[`pdks`](https://github.com/2AMLogic/pdks)** | One-command open-PDK and BSIM-CMG setup for `ngspice` | **[PDK matrix](https://github.com/2AMLogic/pdks#readme)** |
 
-### Agent Orchestration
+### Agent Orchestration Rig · **[2amlogic.com/rig](https://2amlogic.com/rig)**
 
 | Tool | What |
 | :--- | :--- |
-| **[`loom`](https://github.com/2AMLogic/loom)** · **[`anvil`](https://github.com/2AMLogic/anvil)** · **[`squad`](https://github.com/2AMLogic/squad)** | Worktree-isolated engineering orchestration, multi-critic document convergence, and multi-agent room coordination |
+| **[`loom`](https://github.com/2AMLogic/loom)** | Rust-daemon forge orchestration: worktree isolation, 4-lane label state machine, adversarial review |
+| **[`anvil`](https://github.com/2AMLogic/anvil)** | Filesystem-versioned multi-critic convergence across 24 document skills (specs, papers, decks, datasheets) |
+| **[`squad`](https://github.com/2AMLogic/squad)** | Zero-daemon SQLite WAL collaboration room and evidence-gated Science Cards across Claude Code, Codex, and opencode |
+| **[`loom-guard`](https://github.com/2AMLogic/loom-guard)** | Stateless Rust `PreToolUse` destructive-command referee with a `brush-parser` shell AST and 58 safety rules |
+| **[`repo`](https://github.com/2AMLogic/repo)** | Repository hygiene, public-surface scrub, CI optimization, and release skills for Claude Code and Codex |
